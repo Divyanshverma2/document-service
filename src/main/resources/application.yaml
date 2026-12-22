@@ -1,0 +1,31 @@
+server:
+  port: 1013
+
+spring:
+  application:
+    name: document-service
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 30MB
+  datasource:
+    url: jdbc:mysql://localhost:3307/complaint_db
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:dXBncmlldmFuY2UtZ2F0ZXdheS1zZWNyZXQta2V5LW11c3QtYmUtYXQtbGVhc3QtMzItYnl0ZXM=}
+        
+
+
+  
+
